@@ -1,5 +1,21 @@
 # FWell Strata — Windows Pascal Edition
 
+## RTX 5090 Laptop · FWell MTP profile on stock Strata
+
+An [independent test](docs/BLACKWELL.md) ran Qwen4-35B-A3B UD-IQ4_XS on the **same upstream Strata 0.1.100 binary** in both cases. Only the MTP settings changed. The test did not use the Pascal build below.
+
+| P3 benchmark | Control | FWell MTP | Change |
+|---|---:|---:|---:|
+| First request, decode (tokens/s) | 234.5 | **309.4** | **+31.9%** |
+| Repeat, decode (tokens/s) | 280.1 | **336.2** | **+20.0%** |
+| First request, total time (ms) | 2,246 | **1,959** | **−12.8%** |
+
+P3 is a repetitive log. Each request read all 7,094 input tokens and generated 256. These are medians across four control processes and three using the FWell profile on one laptop.
+
+[Settings and method](docs/BLACKWELL.md#mtp-settings) · [Raw measurements (CSV)](docs/blackwell-benchmark.csv) · [Contributed by @simplydominus1-cpu](https://github.com/atlas-ocm/fwell-strata/pull/1)
+
+## GTX 1080 Ti · FWell Strata v0.1.0-alpha
+
 [![FWell Strata on a GTX 1080 Ti with Qwen4-35B-A3B IQ4_XS. Default generated 144.11 tokens/s on warm P3 and passed 3 of 3 separate 128K context tests.](https://github.com/user-attachments/assets/e60c3348-ae59-4678-8f2f-3c86bb034e3f)](https://github.com/atlas-ocm/fwell-strata/releases/tag/v0.1.0-alpha)
 
 Runs **Qwen4-35B-A3B (IQ4_XS)** natively on Windows with one **GTX 1080 Ti (11 GB)** and a local OpenAI-compatible server. No WSL, no compiler, no Python installation.
