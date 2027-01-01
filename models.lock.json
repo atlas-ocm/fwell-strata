@@ -1,0 +1,71 @@
+{
+  "schema": 1,
+  "model": "Qwen4-35B-A3B IQ4_XS",
+  "note": "No model file is part of this repository or its releases. You download the two large files yourself and accept their licenses. Files made from them by Prepare-Model stay on your machine: the Omko license does not allow distributing derivatives.",
+  "inputs": [
+    {
+      "id": "trunk",
+      "purpose": "Model weights and the per-layer embedding table",
+      "file": "Qwen4-35B-A3B-llama_cpp-IQ4_XS-32.0GB.gguf",
+      "size": 32036540288,
+      "sha256": "e368c3b2ab852aeff5ca6b121d03c4956dd2c794ecd4bb9d2bd6e7dce564c231",
+      "url": "https://huggingface.co/omko-ai/Qwen4-35B-A3B-llama_cpp-GGUF/resolve/69b76499bd4bbda6f2c9f1d31af9203c83dda41d/Qwen4-35B-A3B-llama_cpp-IQ4_XS-32.0GB.gguf",
+      "page": "https://huggingface.co/omko-ai/Qwen4-35B-A3B-llama_cpp-GGUF",
+      "revision": "69b76499bd4bbda6f2c9f1d31af9203c83dda41d",
+      "license": "Omko Open Model License (OOML)",
+      "access": "public, no login",
+      "supplied_by": "user"
+    },
+    {
+      "id": "mtp",
+      "purpose": "Draft layer for speculative decoding (MTP)",
+      "file": "mtp-Qwen4-35B-A3B-Q8_0.gguf",
+      "size": 2006805984,
+      "sha256": "09ee7bbed8eb6e8108c4d5eadbfb34f24e899a74ebae65a6675e7b0d660d7cf6",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/resolve/e1bd2361e113c6445bcacb4f1f9c8b99e46a2dda/MTP/mtp-Qwen4-35B-A3B-Q8_0.gguf",
+      "page": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/tree/main/MTP",
+      "revision": "e1bd2361e113c6445bcacb4f1f9c8b99e46a2dda",
+      "license": "Apache-2.0",
+      "access": "public, no login",
+      "supplied_by": "user"
+    },
+    {
+      "id": "draft_vocab_32768",
+      "purpose": "Token ids the draft head may propose (coding profile); base of the 98304-entry list",
+      "file": "draft_vocab_32768.bin",
+      "size": 131072,
+      "sha256": "d2484e765d52b1f1c64f832d4811bacc4cb8c4ece88016167c292939cd3db8e1",
+      "url": "https://raw.githubusercontent.com/7mz4-dev/sm_61-Strata-Special-Kernels/ad1472d12a87b801c54521438c7820f8cf9ba1cc/sm61/run/draft_vocab_32768.bin",
+      "page": "https://github.com/7mz4-dev/sm_61-Strata-Special-Kernels",
+      "revision": "ad1472d12a87b801c54521438c7820f8cf9ba1cc",
+      "license": "No license file at the source; fetched from its author's repository, not redistributed here",
+      "access": "public, no login",
+      "supplied_by": "prepare"
+    },
+    {
+      "id": "bench_p1p5",
+      "purpose": "Prompt generator of the P1-P5 benchmark",
+      "file": "run_5prompt_bench.py",
+      "size": 13472,
+      "sha256": "a479114313d3937fe247df529f28ac01e2b810316acdb0170002cad5b9734ef0",
+      "url": "https://raw.githubusercontent.com/7mz4-dev/sm_61-Strata-Special-Kernels/ad1472d12a87b801c54521438c7820f8cf9ba1cc/sm61/bench/run_5prompt_bench.py",
+      "page": "https://github.com/7mz4-dev/sm_61-Strata-Special-Kernels/tree/ad1472d12a87b801c54521438c7820f8cf9ba1cc/sm61/bench",
+      "revision": "ad1472d12a87b801c54521438c7820f8cf9ba1cc",
+      "license": "No license file at the source; fetched from its author's repository, not redistributed here",
+      "access": "public, no login",
+      "supplied_by": "prepare"
+    }
+  ],
+  "derived": [
+    {"id": "trunk40", "path": "trunk40.gguf", "size": 19922402208, "sha256": "7db5e298a307e09ef0bcea2c790d6b33a5e8231b0e64bb8c337e4dde73f592eb"},
+    {"id": "pack_dense", "path": "pack/dense.bin", "size": 809652736, "sha256": "bfc7568f93aed0ad10d02b4fd6d81f07aaa8e8663bd38d2d8a069ecac9668239"},
+    {"id": "pack_index", "path": "pack/index.txt", "size": 77103, "sha256": "b45023b64479b0f0f6f4fe425fc2f99eb2f97ee25b96fb5f1796406f4ce728a8"},
+    {"id": "pack_native_experts", "path": "pack/native_experts.txt", "size": 2684, "sha256": "29d03ff63221ac5b3a654a1877c54e8499cb7b347b06407f54417bf10932691c"},
+    {"id": "mtp_dense", "path": "mtp/dense.bin", "size": 67713024, "sha256": "fa66b5de96f09ff0bddf25d37d61f9a8318dee7636433536440d6076d0ef6694"},
+    {"id": "mtp_dense_index", "path": "mtp/dense.txt", "size": 1634, "sha256": "0783d54a4d1627f8e01e880b65478b6c354c9f4ebb361757ed5e4436f7164197"},
+    {"id": "mtp_experts", "path": "mtp/experts.bin", "size": 452984832, "sha256": "cc210b4524b8b9fe5061a423daa7baa874e44310d5c58c7349f11919c05980d6"},
+    {"id": "mtp_experts_index", "path": "mtp/experts.txt", "size": 88, "sha256": "37d5c627a9d1d441014cbf2496542b3c19c34311c2df5399dd7c11b300ebb71b"},
+    {"id": "start_profile", "path": "start.bin", "size": 81944, "sha256": "2d2b771dcf90d3a9d56b0ebb4180717eade94adbf4392308dfe90782040a292c"},
+    {"id": "draft_vocab_98304", "path": "draft_vocab_98304.bin", "size": 393216, "sha256": "6af9ccf5604b93681f5f3f17cccc33eb813090801099a13d83f3f3a2793c2df5"}
+  ]
+}

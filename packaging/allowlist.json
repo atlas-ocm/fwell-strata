@@ -1,0 +1,30 @@
+{
+  "patterns": [
+    "fwell/*.py",
+    "profiles/*.json",
+    "models.lock.json",
+    "launchers/*.cmd",
+    "terminal/serve/**",
+    "terminal/strata_control/**",
+    "terminal/strata_cli/**",
+    "terminal/tools/*.py",
+    "terminal/ref/**",
+    "terminal/setup.py",
+    "terminal/requirements.txt",
+    "terminal/data/*.json",
+    "engine/third_party/strata-gguf-py/**",
+    "engine/third_party/*/LICENSE*",
+    "engine/third_party/*/NOTICE*",
+    "notices/**",
+    "LICENSES/**",
+    "LICENSE",
+    "README.md",
+    "UPSTREAM.md",
+    "THIRD_PARTY_NOTICES.md",
+    "patches/**",
+    "docs/BUILD.md",
+    "docs/QUICKSTART.md",
+    "docs/BENCHMARKS.md"
+  ],
+  "exceptions": []
+}

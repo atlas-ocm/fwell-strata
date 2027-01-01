@@ -1,0 +1,8 @@
+{
+  "env": {
+    "FW_GR32_MAX_T": "5",
+    "STRATA_ZERO_COPY_COMBINE": "1",
+    "STRATA_FUSE_HEAD_GR": "0",
+    "STRATA_MTP_FUSE_HEAD_GR": "0"
+  }
+}

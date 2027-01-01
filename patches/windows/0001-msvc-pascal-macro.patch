@@ -1,0 +1,13 @@
+--- a/engine/include/strata/kernels/qsa_select.hpp
++++ b/engine/include/strata/kernels/qsa_select.hpp
+@@ -244,8 +244,8 @@
+ 
+     const char* dx_v = env.scores_dx;
+     const int dx_env = (dx_v != nullptr && dx_v[0] != '\0') ? std::atoi(dx_v) : -1;
+-    const bool pascal = dev.valid && (p.cc_major == 6 || p.sm70_default);
+-    p.dx_on = dev.valid && dx_env != 0 && dev.sms > 0 && (dx_env > 0 || pascal);
++    const bool pascal_device = dev.valid && (p.cc_major == 6 || p.sm70_default);
++    p.dx_on = dev.valid && dx_env != 0 && dev.sms > 0 && (dx_env > 0 || pascal_device);
+     p.dx_sms = dev.sms;
+     const int hfma_raw = nonzero_text(env.scores_dx_hfma2)
+                              ? std::atoi(env.scores_dx_hfma2)
