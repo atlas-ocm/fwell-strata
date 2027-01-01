@@ -1,6 +1,10 @@
 # FWell Strata — Windows Pascal Edition
 
-Runs **Qwen4-35B-A3B (IQ4_XS)** natively on Windows with one **GTX 1080 Ti (11 GB)** and a local OpenAI-compatible server. No WSL, no compiler, no Python installation. Download More GPU.
+[![FWell Strata on a GTX 1080 Ti with Qwen4-35B-A3B IQ4_XS. Default generated 144.11 tokens/s on warm P3 and passed 3 of 3 separate 128K context tests.](https://github.com/user-attachments/assets/e60c3348-ae59-4678-8f2f-3c86bb034e3f)](https://github.com/atlas-ocm/fwell-strata/releases/tag/v0.1.0-alpha)
+
+Runs **Qwen4-35B-A3B (IQ4_XS)** natively on Windows with one **GTX 1080 Ti (11 GB)** and a local OpenAI-compatible server. No WSL, no compiler, no Python installation.
+
+In v0.1.0-alpha, the Default engine generated **144.11 tokens/s** (median of 10 warm P3 runs with 7,089 of 7,094 input tokens cached). In a separate run with the coding profile, it passed **all three 128K tool-use tests**.
 
 **[Download the Windows ZIP](https://github.com/atlas-ocm/fwell-strata/releases/download/v0.1.0-alpha/fwell-strata-v0.1.0-alpha-windows-x64-sm61.zip)** · [Quick Start](docs/QUICKSTART.md) · [Benchmarks](docs/BENCHMARKS.md) · [Release notes and measured speeds](https://github.com/atlas-ocm/fwell-strata/releases/tag/v0.1.0-alpha)
 
